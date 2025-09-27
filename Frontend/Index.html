@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <title>Sajid's Profile</title>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <div class="navs">
+    <nav>
+      <h3><a href="#about" style="color: rgb(255, 213, 0); font-weight: bold;">About</a></h3>
+      <h3><a href="#projects" style="color: white; font-weight: bold;">Projects</a></h3>
+      <h3><a href="#contact" style="color: rgb(255, 213, 0); font-weight: bold;">Contact</a></h3>
+    </nav>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="intro-text">
+        <h4>Hi There!</h4>
+        <h1 class="hero-heading">I'm <span style="color: rgb(255, 213, 0);">Sajid</span></h1>
+        <h3 style="color: rgb(255, 213, 0);">Full-Stack Developer</h3>
+        <p>Hello, I’m Shaik Sajid. I build projects and craft data-driven solutions to solve
+          real-world problems. I’m passionate about exploring new technologies, learning continuously
+          and creating meaningful impact.
+        </p>
+      </div>
+      <div class="intro-image">
+        <img src="images/Me.jpg" alt="Me">
+      </div>
+    </div>
+
+    <!-- Social Links -->
+    <div class="socials">
+      <nav>
+        <a href="https://x.com/ShaikSajid000">
+          <img src="logos/X_logo.jpg" class="social-icon" alt="X" style="width: 32px; height: 32px;">
+        </a>
+        <a href="https://www.linkedin.com/in/sajid-shaik-96624b240/">
+          <img src="logos/linkedin_logo.jpg" class="social-icon" alt="LinkedIn" style="width: 32px; height: 32px;">
+        </a>
+        <a href="https://www.instagram.com/_sajid.shaik_/">
+          <img src="logos/Insta_logo.png" class="social-icon" alt="Instagram" style="width: 32px; height: 32px;">
+        </a>
+      </nav>
+    </div>
+
+    <!-- CV Button -->
+    <a href="Dev_Resume.pdf">
+      <button class="cv-button">View CV</button>
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="about-img">
+      <img src="images/about.png" alt="About Me">
+    </div>
+    <div class="about-content">
+      <h2 style="color: rgb(255, 213, 0);">About Me</h2>
+      <h2>I'm Full-Stack Developer &<br><span style="color:rgb(255, 213, 0)">Data Analyst</span></h2>
+      <p>I’m Shaik Sajid, a passionate developer who finds building websites with Python Full-Stack development nothing short of fun.
+        I love crafting smooth user experiences while also diving deep into data analytics to uncover meaningful insights.
+        Cloud services excite me as they open doors to building scalable, modern solutions that can reach anyone, anywhere.
+        Every project I build is a new chance to learn, experiment and push boundaries.
+      </p>
+      <a href="https://github.com/shaiksajid45">
+        <button class="Know-More">
+          <img src="logos/logo-05.3cd48609.png" alt="GitHub">
+        </button>
+      </a>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2><b>My <span style="color:rgb(255, 213, 0)">Projects</span></b></h2>
+    <div class="projects-container" style="display: flex; gap: 32px">
+      
+      <div class="pc1">
+        <img src="logos/project1.png" alt="Project 1" width="50px" style="border-radius:5px;">
+        <h3 style="color:rgb(255, 213, 0)">Industrial Monitoring and DownTime Management using ML</h3>
+        <p>Engineered an end-to-end web solution in Python and Django, embedding a Bagging Classifier to enable predictive maintenance for industrial machinery.</p>
+        <a href="https://github.com/shaiksajid45/ML_based_Industrial_Monitoring"><button>View</button></a>
+      </div>
+
+      <div class="pc2">
+        <img src="logos/project2.jpg" alt="Project 2" width="50px" style="border-radius:5px;">
+        <h3 style="color:rgb(255, 213, 0)">Centralized digital HealthCare Monitoring</h3>
+        <p>Designed and developed a centralized healthcare monitoring system using Flask, SQLite, and REST APIs with MVC architecture for scalability.</p>
+        <a href="https://github.com/shaiksajid45/MedApp"><button>View</button></a>
+      </div>
+
+      <div class="pc3">
+        <img src="logos/DA.jpg" alt="Project 3" width="50px" style="border-radius:5px;">
+        <h3 style="color:rgb(255, 213, 0)">Youtube Trending Analysis</h3>
+        <p>Built a scalable data pipeline in Python and SQL to process millions of records for trend prediction and insights. Performed EDA for data-driven recommendations.</p>
+        <a href="https://github.com/shaiksajid45/Youtube_Trending_analysis"><button>View</button></a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h1>Contact <span style="color: rgb(255, 213, 0);">ME!</span></h1>
+    <p>Have a question or want to work together? Drop a message below.</p>
+    <form action="https://formspree.io/f/mldpdzao" method="POST">
+      <textarea name="name" placeholder="Full Name" rows="1" cols="40" required></textarea><br>
+      <textarea name="email" placeholder="Mail ID" rows="1" cols="40" required></textarea><br>
+      <textarea name="message" placeholder="Enter Your Message" rows="10" cols="40" required></textarea><br><br>
+      <button type="submit" class="submit">SEND MESSAGE</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    Copyright © 2025 - Sajid - All Rights Reserved
+  </footer>
+</body>
+</html>
